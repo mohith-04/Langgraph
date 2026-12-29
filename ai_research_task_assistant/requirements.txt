@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+langchain-community
+tavily-python
+pypdf
+faiss-cpu
+gradio
+python-dotenv
+pydantic
+langchain-text-splitters
